@@ -4,7 +4,10 @@ This wiki gives you a high-level tour of the R-Type project and points you direc
 
 ## Quick Links
 
-- [Engine & ECS Developer Guide](https://github.com/aernw1/r-type-mirror/blob/main/libs/engine/README.md) — Complete reference for the core engine, module system, and ECS patterns.
+- [Engine & ECS Developer Guide](https://github.com/aernw1/r-type-mirror/blob/main/libs/engine/README.md)
+- [CODING_STYLE.md](https://github.com/aernw1/r-type-mirror/blob/main/CODING_STYLE.md)
+- [Tests directory](https://github.com/aernw1/r-type-mirror/tree/main/tests)
+- [Network library](https://github.com/aernw1/r-type-mirror/tree/main/libs/network)
 
 ## Getting Started
 
