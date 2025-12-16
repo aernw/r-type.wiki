@@ -1,4 +1,4 @@
-This page mirrors `libs/engine/README.md` with a wiki-friendly summary.
+This page mirrors [`libs/engine/README.md`](https://github.com/aernw1/r-type-mirror/blob/main/libs/engine/README.md) with a wiki-friendly summary.
 
 ## Engine Core
 
@@ -26,3 +26,9 @@ registry.AddComponent(e, Position{100, 200});
 auto& pos = registry.GetComponent<Position>(e);
 registry.RemoveComponent<Velocity>(e);
 registry.DestroyEntity(e);
+```
+
+## Systems
+
+- Register systems: `engine->RegisterSystem(std::make_unique<MovementSystem>());`
+- Update loop: `engine->UpdateSystems(deltaTime);`
