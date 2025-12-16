@@ -12,7 +12,7 @@ Run the binaries from `build/bin/` to test your features.
 Feel free to modify them or create new ones.
 
 To compile a new test :
-- put your test file in `/tests/your_test.cpp`
+- put your test file in `tests/your_test.cpp`
 - add it to the [CMakeLists.txt](https://github.com/aernw1/r-type-mirror/blob/main/CMakeLists.txt) :
 
 ```
