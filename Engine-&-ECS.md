@@ -1,5 +1,3 @@
-# Engine & ECS
-
 This page mirrors `libs/engine/README.md` with a wiki-friendly summary.
 
 ## Engine Core
